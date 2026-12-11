@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f0f5f3; color: #1b3028; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .8rem; }
+section { background: white; border: 1px solid #ceddd6; border-radius: .75rem; padding: 1rem; margin-bottom: 1rem; }
+form { display: grid; gap: .5rem; }
+label { display: block; font-weight: 600; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; padding: .55rem; border: 1px solid #839c90; border-radius: .35rem; }
+textarea { resize: vertical; }
+button { width: fit-content; padding: .5rem .8rem; border-radius: .35rem; border: 1px solid #24634b; background: #24634b; color: white; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+ul { padding: 0; list-style: none; }
+li { padding: 1rem 0; border-top: 1px solid #ceddd6; overflow-wrap: anywhere; }
+li p { white-space: pre-wrap; }
+.status { display: inline-block; border-radius: 1rem; padding: .2rem .6rem; font-weight: 600; }
+.pending { background: #fff1c8; color: #674400; }
+.completed { background: #d8f1e2; color: #185135; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .7rem; }
+.delete { background: white; border-color: #a02d2d; color: #a02d2d; }
+@media (max-width: 480px) { main { margin: 1rem auto; } }
